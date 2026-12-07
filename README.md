@@ -14,12 +14,17 @@
   </a>
 </p>
 
-## Selected work
+## ⚙️ Focus
 
-| Project | What it does |
-| --- | --- |
-| [quickfix](https://github.com/pinealctx/quickfix) | A Go FIX engine fork with typed JSON settings and configuration validation. |
-| [nexus-x](https://github.com/pinealctx/nexus-x) | Shared Go libraries for messaging clients, agents, and adaptive cards. |
-| [codex-switch](https://github.com/SilkageNet/codex-switch) | Switch Codex accounts and track quotas from the desktop tray or CLI. |
+- **Trading systems** — reliable services, data flows, and operational tooling
+- **Instant messaging** — real-time communication, protocols, and integrations
+- **Developer platforms** — reusable tooling and agent-facing infrastructure
 
-**Stack** · Go · TypeScript · C#/.NET · Unity · Python · Java
+## 🧰 Technical scope
+
+- **Core stack:** Go · TypeScript · C#/.NET/Unity · Python · Java
+- **Backend & systems:** Service architecture, distributed systems, real-time messaging, API and protocol design
+- **Infrastructure:** Linux, containers, cloud platforms, and CI/CD
+- **Frontend & tooling:** Modern web applications, UI engineering, developer tooling, and agent integrations
+
+[🌐 silkage.net](https://silkage.net)
