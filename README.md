@@ -1,20 +1,25 @@
-# Silkage
+<h1 align="center">Silkage</h1>
 
-Full-stack engineer with a backend and systems focus.
+<p align="center">
+  I build trading and real-time messaging systems, primarily in Go.<br>
+  <a href="https://silkage.net">silkage.net</a>
+</p>
 
-I build trading and instant messaging systems, primarily in Go. I take products across service architecture, infrastructure, developer tooling, agent integrations, and web interfaces.
+<p align="center">
+  <a href="https://ghfind.com/en/u/SilkageNet">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/silkagenet?theme=dark">
+      <img src="https://ghfind.com/api/card/mini/silkagenet?theme=light" alt="Silkage’s open-source activity on GHFind, with a breakdown of contributions, projects, and community activity" width="440">
+    </picture>
+  </a>
+</p>
 
-## ⚙️ Focus
+## Selected work
 
-- **Trading systems** — reliable services, data flows, and operational tooling
-- **Instant messaging** — real-time communication, protocols, and integrations
-- **Developer platforms** — reusable tooling and agent-facing infrastructure
+| Project | What it does |
+| --- | --- |
+| [quickfix](https://github.com/pinealctx/quickfix) | A Go FIX engine fork with typed JSON settings and configuration validation. |
+| [nexus-x](https://github.com/pinealctx/nexus-x) | Shared Go libraries for messaging clients, agents, and adaptive cards. |
+| [codex-switch](https://github.com/SilkageNet/codex-switch) | Switch Codex accounts and track quotas from the desktop tray or CLI. |
 
-## 🧰 Technical scope
-
-- **Core stack:** Go · TypeScript · C#/.NET/Unity · Python · Java
-- **Backend & systems:** Service architecture, distributed systems, real-time messaging, API and protocol design
-- **Infrastructure:** Linux, containers, cloud platforms, and CI/CD
-- **Frontend & tooling:** Modern web applications, UI engineering, developer tooling, and agent integrations
-
-[🌐 silkage.net](https://silkage.net)
+**Stack** · Go · TypeScript · C#/.NET · Unity · Python · Java
